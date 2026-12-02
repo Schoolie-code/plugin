@@ -1,0 +1,23 @@
+{
+  "name": "schoolie",
+  "version": "1.1.3",
+  "description": "Schoolie begeleidt je bij schoolprojecten, huiswerk en leren voor toetsen, op jouw niveau en in je eigen stem.",
+  "author": { "name": "Schoolie", "email": "info@schoolie.nl", "url": "https://schoolie.nl" },
+  "homepage": "https://schoolie.nl",
+  "license": "Proprietary",
+  "keywords": ["school", "studie", "verslag", "huiswerk", "onderwijs"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Schoolie",
+    "shortDescription": "Hulp bij schoolprojecten, huiswerk en toetsen",
+    "longDescription": "Schoolie begeleidt je bij schoolprojecten, huiswerk en leren voor toetsen, op jouw niveau: middelbare school, mbo, hbo of universiteit. Van opdracht tot controle, in je eigen stem, en je bepaalt zelf hoeveel Schoolie doet. Schoolie maakt je mappen, houdt je planning bij en maakt nette Word-documenten.\n\nZeg \"hoi Schoolie\" om te beginnen. Je hebt een account van schoolie.nl nodig.",
+    "developerName": "Schoolie",
+    "category": "Education & Research",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": ["Hoi Schoolie!", "Hoi Schoolie, ik heb een project.", "Hoi Schoolie, waar was ik?"],
+    "websiteURL": "https://schoolie.nl",
+    "composerIcon": "./assets/schoolie.png",
+    "logo": "./assets/schoolie.png"
+  }
+}

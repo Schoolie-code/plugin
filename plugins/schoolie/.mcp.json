@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "schoolie": {
+      "type": "http",
+      "url": "https://api.schoolie.nl/mcp",
+      "note": "De Schoolie-koppeling. Bij de eerste keer log je in met je account van schoolie.nl."
+    }
+  }
+}
