@@ -1,7 +1,7 @@
 {
     "mcpServers":  {
                        "schoolie":  {
-                                        "serverUrl":  "https://api.schoolie.nl/mcp"
+                                        "serverUrl":  "https://api.schoolie.nl/mcp/code"
                                     }
                    }
 }

@@ -3,7 +3,7 @@
     "mcpServers":  {
                        "schoolie":  {
                                         "type":  "streamable-http",
-                                        "url":  "https://api.schoolie.nl/mcp"
+                                        "url":  "https://api.schoolie.nl/mcp/code"
                                     }
                    }
 }
