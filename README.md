@@ -1,6 +1,6 @@
 # Schoolie
 
-De plug-in van [Schoolie](https://schoolie.nl) voor Codex, Claude Code en Antigravity: de koppeling met Schoolie en de skills "hoi Schoolie" en "Meld een probleem". Je hebt een account van Schoolie nodig. De uitleg voor studenten staat op [Mijn Schoolie](https://api.schoolie.nl/mijn/koppelen).
+De plug-in van [Schoolie](https://schoolie.nl) voor Codex, Claude Code en Antigravity: de koppeling met Schoolie en de skills "hoi Schoolie" en "Meld een probleem". Je hebt een account van Schoolie nodig. De uitleg voor studenten staat op [Mijn Schoolie](https://api.schoolie.nl/mijn/koppelen). Vroeg een student je zijn leeromgeving te leren lezen? Volg dan [leeromgeving.md](leeromgeving.md).
 
 ## Voor de AI: Schoolie klaarzetten
 
