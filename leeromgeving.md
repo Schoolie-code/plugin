@@ -15,13 +15,13 @@ Een student vroeg je zijn leeromgeving (zoals Brightspace, OSIRIS, Canvas of Mag
 
 ## In Claude Code
 
-Dit gaat met **Claude in Chrome**, de extensie voor Chrome (niet in Safari), vanaf Claude Pro.
+Dit gaat met **Claude in Chrome**, de extensie voor Chrome (niet in Safari), vanaf Claude Pro. Op Mijn Schoolie heeft de student de extensie al geïnstalleerd; de rest doe jij, zoals in Antigravity.
 
-1. De student zet de extensie Claude in Chrome in Chrome (claude.com/chrome) en logt in met zijn Claude-account.
-2. De student logt zelf in op de leeromgeving en opent in Chrome de pagina met de rubric of handleiding.
-3. De student typt `/chrome` en zet het aan.
-4. Doe de test.
-5. Onthouden: één regel in `CLAUDE.md` in de schoolmap.
+1. Heb je de tools van Claude in Chrome niet? Zeg in één stap hoe de student het aanzet, en dat hij de zin daarna opnieuw stuurt. In de Claude-app (Code): klik op de **+** naast het invoervak en zet bij Connectors **Claude in Chrome** aan (staat hij er niet, dan eerst bij Instellingen > Connectors > Claude in Chrome > Configureren). In de terminal: `/chrome` typen en kiezen dat het standaard aan staat. Staat de extensie er nog niet op: claude.com/chrome.
+2. Weet je niet welke leeromgeving de student heeft? Vraag het (de naam van de school is genoeg) en zoek het adres zelf. Open de leeromgeving in een nieuw tabblad.
+3. Staat er een inlogpagina? Laat de student in dat tabblad zelf inloggen en zeggen: "Ingelogd, ga door." Is de student al ingelogd, ga dan meteen door: vraag welke cursus of opdracht het is en zoek de pagina met de rubric of handleiding zelf.
+4. Doe de test. Is de rubric een pdf als plaatje, lees hem dan met schermafbeeldingen.
+5. Onthouden: één regel in `CLAUDE.md` in de schoolmap, met het adres van de leeromgeving. Daarna zegt de student: "Open mijn leeromgeving."
 
 ## In Codex
 
