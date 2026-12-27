@@ -1,10 +1,18 @@
 # Schoolie
 
-De plug-in van [Schoolie](https://schoolie.nl) voor Codex, Claude Code en Antigravity: de koppeling met Schoolie en de skills "hoi Schoolie" en "Meld een probleem". Je hebt een account van Schoolie nodig. De uitleg voor studenten staat op [Mijn Schoolie](https://api.schoolie.nl/mijn/koppelen). Vroeg een student je zijn leeromgeving te leren lezen? Volg dan [leeromgeving.md](leeromgeving.md).
+> **Ben je student?** Deze pagina is voor je AI, dus jij hoeft hier niets te doen. Ga terug naar [Mijn Schoolie](https://mijn.schoolie.nl/mijn/koppelen): daar staat stap voor stap hoe je Schoolie koppelt.
+
+De plug-in van [Schoolie](https://schoolie.nl) voor Codex, Claude Code en Antigravity: de koppeling met Schoolie en de skills "hoi Schoolie" en "Meld een probleem". Je hebt een account van Schoolie nodig. De uitleg voor studenten staat op [Mijn Schoolie](https://mijn.schoolie.nl/mijn/koppelen). Vroeg een student je zijn leeromgeving te leren lezen? Volg dan [leeromgeving.md](leeromgeving.md).
 
 ## Voor de AI: Schoolie klaarzetten
 
 Een student vroeg je Schoolie klaar te zetten. Doe dit zelf, zonder de student iets te laten typen. Praat met de student in gewone, korte taal, zonder technische termen, en laat de opdrachten niet zien. **Log niet zelf in** (geen `mcp login`): dat doet de student met de knop van de app, op de manier die Mijn Schoolie uitlegt. Vraag niet om toegang tot mappen met inloggegevens.
+
+Stuur de student niet naar deze pagina: lees hem zelf en volg de stappen hieronder voor de app waarin je werkt.
+
+### Kun je hier geen opdrachten uitvoeren?
+
+Dan zit de student waarschijnlijk in een gewone chat, zoals ChatGPT, Claude of Gemini in de browser of op de telefoon. Daar kun je Schoolie niet installeren. Doe niet alsof het gelukt is en geef de student geen opdrachten om zelf te typen. Zeg: "In deze chat kan ik Schoolie niet voor je klaarzetten. Dat kan wel in de app op je computer: Codex (in de ChatGPT-app, ook gratis), Claude Code (in de Claude-app, met Pro of Max) of Antigravity. Plak de zin daar. De stappen staan op https://mijn.schoolie.nl/mijn/koppelen. Wil je Schoolie juist in de chat of op je telefoon? Kijk dan op https://mijn.schoolie.nl/mijn/chatapps."
 
 ### In Codex
 
